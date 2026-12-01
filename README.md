@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 - 🔭 I’m a third-year Ph.D. candidate at [Xtian Group](https://xtian.sjtu.edu.cn/), [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), advised by [Prof. Xiaohua Tian](https://xtian.sjtu.edu.cn/).
-- 🌱 I previously worked on **Hybrid Active-Passive Communication** for Ambient IoT. I am now building **Physical AI Agents** that sense, reason, and act in the radio world, and exploring **game narrative** agents.
+- 🌱 I previously worked on **Hybrid Active-Passive Communication** for Ambient IoT. I am now building **radio agents** for signal generation and hardware experiments, and exploring **game narrative agents**.
 - 🏢 I’m currently interning at Tencent IEG through the 2026 Tencent Rhino-bird Research Elite Program.
 - ⚡ Python / C / C++ / Verilog
 - 💬 Homepage: [jiazhen-lei.github.io](https://jiazhen-lei.github.io/)
