@@ -31,6 +31,7 @@ I was selected for the 2026 Tencent Rhino-bird Research Elite Program (2026腾�
 
 # 🔥 News
 
+- _2026.12_: One first-author paper accepted by <span class='paper-badge'>JCIN 2026</span> **RadioMaster: Multi-Agent Autonomous Radio Signal Generation**.
 - _2026.05_: Selected for the 2026 Tencent Rhino-bird Research Elite Program (2026腾讯犀牛鸟精英人才计划) and will intern at Tencent IEG, working on game narrative agents and foundation models.
 - _2026.03_: One first-author paper accepted by <span class='paper-badge'>TMC 2026</span> **Tiga: Autonomous Hybrid Active-Passive Communication for Ambient IoT System**.
 
@@ -49,7 +50,7 @@ I was selected for the 2026 Tencent Rhino-bird Research Elite Program (2026腾�
     <h3>Radio Agent</h3>
     <p>Building agents for radio signal generation and hardware experiments.</p>
     <p class="interest-works">
-      <a href="https://arxiv.org/abs/2606.01862">RadioMaster <span class="paper-prebadge">arXiv</span></a>
+      <a href="https://arxiv.org/abs/2606.01862">RadioMaster <span class="paper-badge">JCIN</span></a>
       <a href="/deepradio/">DeepRadio <span class="paper-prebadge">arXiv</span></a>
     </p>
   </div>
@@ -74,11 +75,12 @@ I was selected for the 2026 Tencent Rhino-bird Research Elite Program (2026腾�
 - <span class='paper-prebadge'>arXiv</span> **Enabling Agile Ambient IoT Networking via a Parameterized Hybrid Radio**<br>
   _<u><b>Jiazhen Lei</b></u>, Fengyuan Zhu, Tianze Cao, Yuxin Sha, Linling Zhong, Wenhui Li, Bingbing Wang, Zeming Yang, Jinyang Sun, Yibin Deng, Xiaohua Tian_<br>
   <!-- _IEEE/ACM Transcations on Networking_, 2026 (CCF-A)(In Submission)<br> -->
-  <span class='paper-asset'><a href="https://arxiv.org/abs/2605.18314">Page</a></span> <span class='paper-asset'><a href="https://arxiv.org/pdf/2605.18314">PDF</a></span> <span class='paper-asset'><a href="https://github.com/Jiazhen-Lei/Janus">Code</a></span>  
+  <span class='paper-asset'><a href="https://arxiv.org/abs/2605.18314">Page</a></span> <span class='paper-asset'><a href="https://arxiv.org/pdf/2605.18314">PDF</a></span>   <span class='paper-asset'><a href="https://github.com/Jiazhen-Lei/Janus">Code</a></span>  
 
-- <span class='paper-prebadge'>arXiv</span> **RadioMaster: Multi-Agent System for Autonomous Radio Signal Generation**<br>
-_<u><b>Jiazhen Lei</b></u>, Yuxin Sha, Tianze Cao, Sihan Wang, Bingbing Wang, Fengyuan Zhu, Xiaohua Tian_<br>
-<span class='paper-asset'><a href="https://arxiv.org/abs/2606.01862">Page</a></span> <span class='paper-asset'><a href="https://arxiv.org/pdf/2606.01862">PDF</a></span>
+- <span class='paper-purple'>JCIN 2026</span> **RadioMaster: Multi-Agent Autonomous Radio Signal Generation**<br>
+  _<u><b>Jiazhen Lei</b></u>, Yuxin Sha, Tianze Cao, Sihan Wang, Bingbing Wang, Fengyuan Zhu, Xiaohua Tian_<br>
+  _Journal of Communications and Information Networks_, 2026<br>
+  <span class='paper-asset'><a href="https://arxiv.org/abs/2606.01862">arXiv</a></span> <span class='paper-asset'><a href="https://arxiv.org/pdf/2606.01862">PDF</a></span>
 
 - <span class='paper-prebadge'>arXiv</span> **DeepRadio: A Human–Agent Workspace for Physical Radio Development**<br>
 _<u><b>Jiazhen Lei*</b></u>, Yuxin Sha*, Sihan Wang, Wenhui Li, Jinyang Sun, Chengyu Lu, Xiaohua Tian_<br>
@@ -89,6 +91,11 @@ _<u><b>Jiazhen Lei*</b></u>, Yuxin Sha*, Sihan Wang, Wenhui Li, Jinyang Sun, Che
   _<u><b>Jiazhen Lei</b></u>, Bingbing Wang, Fengyuan Zhu, Tianze Cao, Wenhui Li, Linling Zhong, Xiaohua Tian_<br>
   _IEEE Transactions on Mobile Computing_, 2026 (CCF-A)<br>
   <span class='paper-asset'><a href="https://ieeexplore.ieee.org/abstract/document/11433082">Page</a></span> <span class='paper-asset'><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11433082">PDF</a></span> 
+
+- <span class='paper-badge'>JCIN 2026</span> **RadioMaster: Multi-Agent Autonomous Radio Signal Generation**<br>
+  _<u><b>Jiazhen Lei</b></u>, Yuxin Sha, Tianze Cao, Sihan Wang, Bingbing Wang, Fengyuan Zhu, Xiaohua Tian_<br>
+  _Journal of Communications and Information Networks_, 2026<br>
+  <span class='paper-asset'><a href="https://arxiv.org/abs/2606.01862">arXiv</a></span> <span class='paper-asset'><a href="https://arxiv.org/pdf/2606.01862">PDF</a></span>
 
 - <span class='paper-badge'>TMC 2026</span> **Hi-MAC: An Intelligent MAC for Heterogeneous Wireless Network**<br>
   _Wenhui Li, Yibin Deng, Fengyuan Zhu, <u><b>Jiazhen Lei</b></u>, Linling Zhong, Zeming Yang, Bingbing Wang, Xiaohua Tian_<br>
@@ -120,11 +127,7 @@ _IEEE Transactions on Networking_, 2025 (CCF-A)<br>
 - <span class='paper-prebadge'>arXiv</span> **Enabling Agile Ambient IoT Networking via a Parameterized Hybrid Radio**<br>
   _<u><b>Jiazhen Lei</b></u>, Fengyuan Zhu, Tianze Cao, Yuxin Sha, Linling Zhong, Wenhui Li, Bingbing Wang, Zeming Yang, Jinyang Sun, Yibin Deng, Xiaohua Tian_<br>
   <!-- _IEEE/ACM Transcations on Networking_, 2026 (CCF-A)(In Submission)<br> -->
-  <span class='paper-asset'><a href="https://arxiv.org/abs/2605.18314">Page</a></span> <span class='paper-asset'><a href="https://arxiv.org/pdf/2605.18314">PDF</a></span> <span class='paper-asset'><a href="https://github.com/Jiazhen-Lei/Janus">Code</a></span>  
-
-- <span class='paper-prebadge'>arXiv</span> **RadioMaster: Multi-Agent System for Autonomous Radio Signal Generation**<br>
-_<u><b>Jiazhen Lei</b></u>, Yuxin Sha, Tianze Cao, Sihan Wang, Bingbing Wang, Fengyuan Zhu, Xiaohua Tian_<br>
-<span class='paper-asset'><a href="https://arxiv.org/abs/2606.01862">Page</a></span> <span class='paper-asset'><a href="https://arxiv.org/pdf/2606.01862">PDF</a></span>
+  <span class='paper-asset'><a href="https://arxiv.org/abs/2605.18314">Page</a></span> <span class='paper-asset'><a href="https://arxiv.org/pdf/2605.18314">PDF</a></span>   <span class='paper-asset'><a href="https://github.com/Jiazhen-Lei/Janus">Code</a></span>  
 
 - <span class='paper-prebadge'>arXiv</span> **DeepRadio: A Human–Agent Workspace for Physical Radio Development**<br>
 _<u><b>Jiazhen Lei*</b></u>, Yuxin Sha*, Sihan Wang, Wenhui Li, Jinyang Sun, Chengyu Lu, Xiaohua Tian_<br>
