@@ -99,6 +99,16 @@ I was selected for the 2026 Tencent Rhino-bird Research Elite Program (2026è…¾è®
   _Journal of Communications and Information Networks_, 2026<br>
   <span class='paper-asset'><a href="https://arxiv.org/abs/2606.01862">arXiv</a></span> <span class='paper-asset'><a href="https://arxiv.org/pdf/2606.01862">PDF</a></span>
 
+- <span class='paper-badge'>TMC 2026</span> **iMAC: Squeeze More from Random Access with MARL for Densely-deployed IoT**<br>
+  _Wenhui Li, <u><b>Jiazhen Lei</b></u>, Fengyuan Zhu, Bingbing Wang, Linling Zhong, Zeming Yang, Xiaohua Tian_<br>
+  _IEEE Transactions on Mobile Computing_, 2026 (CCF-A)<br>
+  <span class='paper-asset'><a href="https://ieeexplore.ieee.org/abstract/document/11841719">Page</a></span> <span class='paper-asset'><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11841719">PDF</a></span>
+
+- <span class='paper-badge'>TMC 2026</span> **High-Throughput Wi-Fi Downlink for Ambient IoT via Physical-Layer Waveform Emulation**<br>
+  _Bingbing Wang, Xiaohua Tian, <u><b>Jiazhen Lei</b></u>, Zeming Yang, Fengyuan Zhu, Linling Zhong, Yibin Deng, Pei Lv, Mingliang Xu_<br>
+  _IEEE Transactions on Mobile Computing_, 2026 (CCF-A)<br>
+  <span class='paper-asset'><a href="https://ieeexplore.ieee.org/abstract/document/11781240">Page</a></span> <span class='paper-asset'><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11781240">PDF</a></span>
+
 - <span class='paper-badge'>TMC 2026</span> **Hi-MAC: An Intelligent MAC for Heterogeneous Wireless Network**<br>
   _Wenhui Li, Yibin Deng, Fengyuan Zhu, <u><b>Jiazhen Lei</b></u>, Linling Zhong, Zeming Yang, Bingbing Wang, Xiaohua Tian_<br>
   _IEEE Transactions on Mobile Computing_, 2026 (CCF-A)<br>
